@@ -2,7 +2,7 @@
 
 ### 👨🏻‍💻 &nbsp;meow meow
 🌱 &nbsp;https://xuolynn.net \
-🎸 &nbsp;i like to play guitar in my free time.
+🎸 &nbsp;i like to play guitar in my free time (im really bad though).
 
 
 ### 🛠 &nbsp;Tech Stack
