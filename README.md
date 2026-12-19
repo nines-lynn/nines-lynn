@@ -1,4 +1,4 @@
-<!-- ## 👋 &nbsp;hi im xuo -->
+aaaaaaaaa <!-- ## 👋 &nbsp;hi im xuo -->
 
 ### 👨🏻‍💻 &nbsp;meow meow
 🌱 &nbsp;https://nines.lol \
@@ -20,7 +20,7 @@
 ### ⚙️ &nbsp;Cool Analytics
 <p align="left">
 <a href="https://github.com/nines-lynn">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=xuo-lynn&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=nines-lynn&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
 </a>
 </p>
 
